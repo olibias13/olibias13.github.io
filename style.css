@@ -19,3 +19,7 @@
 .stat-1 {
   color: rgb(200, 80, 200)
 }
+
+.video-box {
+  min-height: 200px;
+}
