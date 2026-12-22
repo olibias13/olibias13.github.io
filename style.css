@@ -4,3 +4,14 @@
   color: white
 }
 
+@media (min-width: 992px) {
+  .navbar-nav {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+.navbar-custom {
+  background-color: rgb(73, 2, 83);
+}
