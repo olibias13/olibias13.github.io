@@ -77,3 +77,34 @@ tbody th {
   text-anchor: middle;
   dominant-baseline: central;
 }
+
+.terminal {
+  background-color: rgb(13,15,18);
+  border: 1px solid rgb(73,80,87);
+  border-radius: 10px;
+  font-family: monospace;
+}
+
+.terminal-title {
+  padding: 8px 14px;
+  border-bottom: 1px solid rgb(73,80,87);
+}
+
+#output {
+  padding: 12px 14px;
+}
+
+.terminal-input {
+  display: flex;
+  gap: 8px;
+  padding: 0 14px 12px;
+}
+
+.terminal-input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+  font-family: inherit;
+}
