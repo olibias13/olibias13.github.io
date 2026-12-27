@@ -22,3 +22,19 @@ A small website I'm building to track my progress and show my personal projects
 **Solution:** I replaced `text-secondary` with `text-body-secondary`, which raises the ratio to about 7:1.
 
 **Learned:** Even small design decisions can make a big difference in user experience. 
+
+### XSS in Terminal 
+
+**Problem:** The Terminal on the IT page prints whatver visitors type. When I tested it with `innerHTML`, the input `<img scr=x onerror=alert(1)>` was executed.
+
+**Solution:** I create every line with `createElement` and insert the input with `textContent`, so the browser treats t as plain text. The same test now just prints the text.
+
+**Learned:** Never trust user input. Even in a small project of my own, one careless line can put visitors at risk without me noticing.
+
+### Unexpected commands
+
+**Problem:** Typing `constructor` printed internal JavaScript code, even though I never defined that command. Every JavaScript object inherits a few properties like this one.
+
+**Solution:** I check with `Object.hasOwn` whether the command is really in my own list. Everything else gets an error message.
+
+**Learned:** I test with input nobody would expect, and I only allow what I explicitly defined instead of trying to block everything else.
