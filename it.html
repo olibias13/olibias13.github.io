@@ -6,7 +6,7 @@
     <meta property="og:title" content="Oliver Bias - IT student" />
     <meta
       property="og:description"
-      content="Computer science student working towards IT security. Projects I've buld myself, the problems I ran into and how i solved them."
+      content="Computer science student working towards IT security. Projects I've built myself, the problems I ran into and how I solved them."
     />
     <meta
       property="og:image"
@@ -81,23 +81,56 @@
       </div>
     </div>
     <div class="container mb-4">
-      <div class="card text-center">
-        <h5 class="card-header">Port Scanner</h5>
-        <div class="card-body">
-          <h5 class="card-title">Language: Python</h5>
-          <p class="card-text">
-             A small command-line tool that scans a range of TCP ports on a host
-            and lists the open ones. Some ports never reply, so without a
-            timeout the scanner would get stuck waiting. I set a limit of two
-            seconds and handle silent ports separately from closed ones.
-          </p>
-          <a
-            href="https://github.com/olibias13/port-scanner.git"
-            class="btn btn-custom"
-            rel="noopener"
-            target="_blank"
-            >View Code</a
-          >
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card">
+            <h5 class="card-header">Port Scanner</h5>
+            <div class="card-body">
+              <h5 class="card-title">Built with: Python</h5>
+              <p class="card-text">
+                A small command-line tool that scans a range of TCP ports on a
+                host and lists the open ones. Some ports never reply, so without
+                a timeout the scanner would get stuck waiting. I set a limit of
+                two seconds and handle silent ports separately from closed ones.
+              </p>
+              <a
+                href="https://github.com/olibias13/port-scanner.git"
+                class="btn btn-custom"
+                rel="noopener"
+                target="_blank"
+                >View Code</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card">
+            <h5 class="card-header">CO2 Footprint Tracker</h5>
+            <div class="card-body">
+              <h5 class="card-title">
+                Built with: HTML, CSS, JavaScript, Bootstrap
+              </h5>
+              <p class="card-text">
+                A responsive website with a table of fictional company CO2
+                emissions that visitors can sort and filter. My first version
+                used <code>innerHTML</code>, which can allow code injection (XSS). I rebuilt
+                it with <code>createElement</code> and <code>textContent</code>, so every value is
+                inserted as plain text.
+              </p>
+              <div class="d-flex flex-wrap gap-2">
+              <a
+                href="https://github.com/olibias13/co2-footprint-fallstudie"
+                class="btn btn-custom"
+                rel="noopener"
+                target="_blank"
+                >View Code</a>
+              <a href="https://oliverbias.com/co2-footprint-fallstudie/"
+              class="btn btn-custom"
+              rel="noopener"
+              target="_blank">View website</a> 
+              </div> 
+            </div>
+          </div>
         </div>
       </div>
     </div>
