@@ -23,3 +23,7 @@
 .video-box {
   min-height: 200px;
 }
+
+tbody th {
+  font-weight: normal;
+}
