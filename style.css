@@ -92,6 +92,7 @@ tbody th {
 
 #output {
   padding: 12px 14px;
+  overflow-wrap: anywhere;
 }
 
 .terminal-input {
@@ -107,6 +108,7 @@ tbody th {
   color: white;
   flex: 1;
   font-family: inherit;
+  min-width: 0;
 }
 
 .terminal-input label {
