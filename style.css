@@ -108,3 +108,7 @@ tbody th {
   flex: 1;
   font-family: inherit;
 }
+
+.terminal-input label {
+  color: rgb(200, 80, 200);
+}
