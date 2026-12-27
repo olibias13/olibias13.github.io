@@ -25,9 +25,9 @@ A small website I'm building to track my progress and show my personal projects
 
 ### XSS in Terminal 
 
-**Problem:** The Terminal on the IT page prints whatver visitors type. When I tested it with `innerHTML`, the input `<img scr=x onerror=alert(1)>` was executed.
+**Problem:** The Terminal on the IT page prints whatever visitors type. When I tested it with `innerHTML`, the input `<img src=x onerror=alert(1)>` was executed.
 
-**Solution:** I create every line with `createElement` and insert the input with `textContent`, so the browser treats t as plain text. The same test now just prints the text.
+**Solution:** I create every line with `createElement` and insert the input with `textContent`, so the browser treats it as plain text. The same test now just prints the text.
 
 **Learned:** Never trust user input. Even in a small project of my own, one careless line can put visitors at risk without me noticing.
 
